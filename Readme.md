@@ -54,11 +54,11 @@ Solutions focus on clear reasoning, efficient algorithms, readable implementatio
 | Difficulty | Problems |
 |---|---:|
 | 🟢 Easy | 24 |
-| 🟡 Medium | 33 |
+| 🟡 Medium | 36 |
 | 🔴 Hard | 18 |
-| **Total unique problems** | **75** |
-| **Problem-language implementations** | **81** |
-| **Solution source files scanned** | **86** |
+| **Total unique problems** | **78** |
+| **Problem-language implementations** | **84** |
+| **Solution source files scanned** | **89** |
 <!-- AUTO_STATS:END -->
 
 > This dashboard is generated from the repository's problem catalog and solution-file metadata by `scripts/update_readme.py`.
@@ -172,7 +172,7 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | Backtracking | Java |
 
 <details>
-<summary>Show all 67 remaining solutions</summary>
+<summary>Show all 70 remaining solutions</summary>
 
 | # | Problem | Difficulty | Topics | Language(s) |
 |---:|---|---|---|---|
@@ -180,9 +180,11 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | 🟡 Medium | — | SQL |
 | 180 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | 🟡 Medium | — | SQL |
 | 181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 🟢 Easy | — | SQL |
+| 184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | 🟡 Medium | — | SQL |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | 🟢 Easy | — | Go |
 | 462 | [Minimum Moves To Equal Array Elements Ii Py](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii-py/) | 🟡 Medium | — | Python |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | 🟢 Easy | — | SQL |
+| 585 | [Investments In 2016](https://leetcode.com/problems/investments-in-2016/) | 🟡 Medium | — | SQL |
 | 586 | [Customer Placing The Largest Number Of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) | 🟢 Easy | — | SQL |
 | 596 | [Classes With At Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | 🟢 Easy | — | Python |
 | 608 | [Tree Node](https://leetcode.com/problems/tree-node/) | 🟡 Medium | — | SQL |
@@ -190,6 +192,7 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | 🟡 Medium | — | SQL |
 | 1141 | [User Activity For The Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | 🟢 Easy | — | SQL |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | 🟡 Medium | — | SQL |
+| 1201 | [Ugly Number Iii](https://leetcode.com/problems/ugly-number-iii/) | 🟡 Medium | — | Go |
 | 1267 | [Count Servers That Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | 🟡 Medium | — | Python |
 | 1280 | [Students And Examinations](https://leetcode.com/problems/students-and-examinations/) | 🟢 Easy | — | SQL |
 | 1341 | [Movie Rating](https://leetcode.com/problems/movie-rating/) | 🟡 Medium | — | SQL |
@@ -257,10 +260,10 @@ The first 8 solutions are shown by default to keep this README compact. Open the
 | Language | Tracked problem-language pairs |
 |---|---:|
 | Python | 23 |
-| SQL | 17 |
+| SQL | 19 |
 | Java | 14 |
 | JavaScript | 14 |
-| Go | 12 |
+| Go | 13 |
 | Bash | 1 |
 <!-- AUTO_LANGUAGES:END -->
 
