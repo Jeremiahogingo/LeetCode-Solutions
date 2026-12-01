@@ -54,11 +54,11 @@ Solutions focus on clear reasoning, efficient algorithms, readable implementatio
 | Difficulty | Problems |
 |---|---:|
 | 🟢 Easy | 24 |
-| 🟡 Medium | 31 |
-| 🔴 Hard | 17 |
-| **Total unique problems** | **72** |
-| **Problem-language implementations** | **78** |
-| **Solution source files scanned** | **83** |
+| 🟡 Medium | 33 |
+| 🔴 Hard | 18 |
+| **Total unique problems** | **75** |
+| **Problem-language implementations** | **81** |
+| **Solution source files scanned** | **86** |
 <!-- AUTO_STATS:END -->
 
 > This dashboard is generated from the repository's problem catalog and solution-file metadata by `scripts/update_readme.py`.
@@ -166,16 +166,18 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 2 | [One Additional Character: Previous](https://leetcode.com/problems/one-additional-character-previous/) | 🔴 Hard | — | JavaScript |
 | 3 | [Merge The Two Halves](https://leetcode.com/problems/merge-the-two-halves/) | 🟡 Medium | — | Go |
 | 4 | [Traverse From Bottom To Top Along The Left Column](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 Hard | — | JavaScript, Python |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium | — | Go |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | Linked List | Python |
 | 32 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | 🔴 Hard | Stack, Dynamic Programming | Python |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | Backtracking | Java |
-| 178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | 🟡 Medium | — | SQL |
 
 <details>
-<summary>Show all 64 remaining solutions</summary>
+<summary>Show all 67 remaining solutions</summary>
 
 | # | Problem | Difficulty | Topics | Language(s) |
 |---:|---|---|---|---|
+| 81 | [Search In Rotated Sorted Array Ii](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | 🟡 Medium | — | Go |
+| 178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | 🟡 Medium | — | SQL |
 | 180 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | 🟡 Medium | — | SQL |
 | 181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 🟢 Easy | — | SQL |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | 🟢 Easy | — | Go |
@@ -194,6 +196,7 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 1352 | [Product Of The Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | 🟡 Medium | — | JavaScript |
 | 1385 | [Find The Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | 🟢 Easy | — | Python |
 | 1606 | [Find Servers That Handled Most Number Of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | 🔴 Hard | — | Python |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | 🔴 Hard | — | Go |
 | 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | 🟡 Medium | — | Python |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | 🔴 Hard | — | JavaScript |
 | 2914 | [Minimum Number Of Changes](https://leetcode.com/problems/minimum-number-of-changes/) | 🟡 Medium | — | JavaScript |
@@ -257,7 +260,7 @@ The first 8 solutions are shown by default to keep this README compact. Open the
 | SQL | 17 |
 | Java | 14 |
 | JavaScript | 14 |
-| Go | 9 |
+| Go | 12 |
 | Bash | 1 |
 <!-- AUTO_LANGUAGES:END -->
 
