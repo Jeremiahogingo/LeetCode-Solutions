@@ -54,11 +54,11 @@ Solutions focus on clear reasoning, efficient algorithms, readable implementatio
 | Difficulty | Problems |
 |---|---:|
 | 🟢 Easy | 24 |
-| 🟡 Medium | 36 |
-| 🔴 Hard | 18 |
-| **Total unique problems** | **78** |
-| **Problem-language implementations** | **84** |
-| **Solution source files scanned** | **89** |
+| 🟡 Medium | 37 |
+| 🔴 Hard | 20 |
+| **Total unique problems** | **81** |
+| **Problem-language implementations** | **87** |
+| **Solution source files scanned** | **92** |
 <!-- AUTO_STATS:END -->
 
 > This dashboard is generated from the repository's problem catalog and solution-file metadata by `scripts/update_readme.py`.
@@ -172,7 +172,7 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | Backtracking | Java |
 
 <details>
-<summary>Show all 70 remaining solutions</summary>
+<summary>Show all 73 remaining solutions</summary>
 
 | # | Problem | Difficulty | Topics | Language(s) |
 |---:|---|---|---|---|
@@ -187,9 +187,11 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 585 | [Investments In 2016](https://leetcode.com/problems/investments-in-2016/) | 🟡 Medium | — | SQL |
 | 586 | [Customer Placing The Largest Number Of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) | 🟢 Easy | — | SQL |
 | 596 | [Classes With At Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | 🟢 Easy | — | Python |
+| 601 | [Human Traffic Of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | 🔴 Hard | — | SQL |
 | 608 | [Tree Node](https://leetcode.com/problems/tree-node/) | 🟡 Medium | — | SQL |
 | 620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | 🟢 Easy | — | SQL |
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | 🟡 Medium | — | SQL |
+| 1070 | [Product Sales Analysis Iii](https://leetcode.com/problems/product-sales-analysis-iii/) | 🟡 Medium | — | SQL |
 | 1141 | [User Activity For The Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | 🟢 Easy | — | SQL |
 | 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | 🟡 Medium | — | SQL |
 | 1201 | [Ugly Number Iii](https://leetcode.com/problems/ugly-number-iii/) | 🟡 Medium | — | Go |
@@ -200,6 +202,7 @@ The updater recursively scans the language folders under each difficulty. Folder
 | 1385 | [Find The Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | 🟢 Easy | — | Python |
 | 1606 | [Find Servers That Handled Most Number Of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | 🔴 Hard | — | Python |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | 🔴 Hard | — | Go |
+| 2097 | [Valid Arrangement Of Pair](https://leetcode.com/problems/valid-arrangement-of-pair/) | 🔴 Hard | — | Go |
 | 2747 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | 🟡 Medium | — | Python |
 | 2911 | [Minimum Changes To Make K Semi Palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | 🔴 Hard | — | JavaScript |
 | 2914 | [Minimum Number Of Changes](https://leetcode.com/problems/minimum-number-of-changes/) | 🟡 Medium | — | JavaScript |
@@ -260,10 +263,10 @@ The first 8 solutions are shown by default to keep this README compact. Open the
 | Language | Tracked problem-language pairs |
 |---|---:|
 | Python | 23 |
-| SQL | 19 |
+| SQL | 21 |
+| Go | 14 |
 | Java | 14 |
 | JavaScript | 14 |
-| Go | 13 |
 | Bash | 1 |
 <!-- AUTO_LANGUAGES:END -->
 
